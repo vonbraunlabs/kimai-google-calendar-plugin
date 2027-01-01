@@ -104,7 +104,7 @@ jobs:
 
       - name: Comentar na PR
         if: hashFiles('coverage/cobertura.xml') != ''
-        uses: marocchino/sticky-pull-request-comment@v3.0.5
+        uses: marocchino/sticky-pull-request-comment@v4.0.2
         with:
           header: cobertura-de-testes
           path: code-coverage-results.md
